@@ -1,0 +1,1 @@
+Add your profile photo to this folder. Then replace the RG placeholder in index.html with an <img> element.
